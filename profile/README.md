@@ -14,21 +14,21 @@ It is developed by the [Chair of Communication Science, RWTH Aachen University](
 
 | Repository | What it is |
 | --- | --- |
-| [askurious](https://github.com/askurious/askurious) | The platform: questionnaire editor, fieldwork, live votes, interviews, analysis and export. |
+| [askurious](https://github.com/askurious/askurious) | The platform: questionnaire editor, fieldwork, live votes, interviews, diary studies, analysis and export; add-on modules extend it through a versioned interface. |
 | [askurious-diary-android](https://github.com/askurious/askurious-diary-android) | The Android app for diary studies (experience sampling): prompts at fixed or random times, offline answers. |
 | [askurious-constructs](https://github.com/askurious/askurious-constructs) | The open catalogue of constructs: scales and standard questions with sources, licences and structure, in signed releases that every installation syncs with. |
 
 ## Try it
 
-- Platform: [askurious.de](https://askurious.de)
+- Platform: [askurious.de](https://askurious.de); participants answer at ask.askurious.de
 - All question types in action: [ask.askurious.de/s/introduction](https://ask.askurious.de/s/introduction)
 
 ## What it covers
 
 - **Plan:** study plan with hypotheses, power analysis, validated scales, pre-registration snapshot.
 - **Build:** more than forty element types, flow logic, quotas, twelve survey languages, accessibility after BITV 2.0 / WCAG 2.1 AA.
-- **Field:** links and QR codes, panel providers, data-quality checks, live votes, interviews, diary studies, paper questionnaires.
-- **Analyse and share:** results in APA style, choice models, method section, export for the common statistics programs and R, open data for Zenodo and Coscine.
+- **Field:** links and QR codes, panel providers, data-quality checks, live votes, interviews (also by people without an account, with a personal link), diary studies, paper questionnaires.
+- **Analyse and share:** results in APA style, choice models, coding of interview transcripts, method section, export for the common statistics programs and R, open data for Zenodo and Coscine.
 - **Data protection:** deletion codes, retention periods, and a privacy concept built from the code.
 
 ## Who is behind it
@@ -41,7 +41,7 @@ The code is open source under the [European Union Public Licence 1.2](https://in
 
 Brauner, P., & Philipsen, R. (2026). *Askurious* [Computer software]. RWTH Aachen University. https://doi.org/10.5281/zenodo.23612928
 
-Please name the release you used; details are in [CITATION.cff](https://github.com/askurious/askurious/blob/main/CITATION.cff).
+This DOI stands for all versions and leads to the latest release; each release has a DOI of its own. Please name the release you used; details are in [CITATION.cff](https://github.com/askurious/askurious/blob/main/CITATION.cff).
 
 ## Contact
 
